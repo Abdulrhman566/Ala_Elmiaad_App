@@ -1,0 +1,335 @@
+{
+  "@@locale": "en",
+  "appName": "Ala Elmiaad",
+  "tagline": "Keep your car and motorbike maintenance on schedule",
+  "login": "Log in",
+  "signup": "Create account",
+  "logout": "Log out",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "fullName": "Full name",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "loginTitle": "Welcome back",
+  "loginSubtitle": "Log in to follow your vehicles' maintenance",
+  "signupTitle": "Create your account",
+  "signupSubtitle": "Start tracking your vehicle maintenance in minutes",
+  "noAccount": "Don't have an account?",
+  "haveAccount": "Already have an account?",
+  "language": "Language",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "fieldRequired": "This field is required",
+  "invalidEmail": "Enter a valid email address",
+  "passwordTooShort": "Password must be at least {min} characters",
+  "@passwordTooShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "passwordsMismatch": "Passwords do not match",
+  "errInvalidEmail": "The email address is not valid.",
+  "errUserDisabled": "This account has been disabled.",
+  "errUserNotFound": "No account found with these details.",
+  "errWrongPassword": "Email or password is incorrect.",
+  "errEmailInUse": "This email is already registered.",
+  "errWeakPassword": "The password is too weak.",
+  "errNetwork": "No internet connection. Please try again.",
+  "errTooManyRequests": "Too many attempts. Please try again later.",
+  "errPermission": "You do not have permission for this action.",
+  "errOperationNotAllowed": "Email sign-in is not enabled for this app.",
+  "errCache": "Could not read or save data on this device.",
+  "errUnknown": "Something went wrong. Please try again.",
+  "tabHome": "Home",
+  "tabHistory": "History",
+  "tabReminders": "Reminders",
+  "tabMap": "Map",
+  "welcomeUser": "Welcome, {name}",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addNew": "Add",
+  "activeVehicle": "Active",
+  "addPlan": "Add plan",
+  "addVehicle": "Add vehicle",
+  "allCategories": "All",
+  "allVehicles": "All vehicles",
+  "allowLocation": "Allow location",
+  "applyTemplates": "Use ready-made plans",
+  "applyTemplatesHint": "Adds typical intervals for this vehicle type. You can edit each one.",
+  "brand": "Brand",
+  "cancel": "Cancel",
+  "catAirFilter": "Air filter",
+  "catBattery": "Battery",
+  "catBrakes": "Brakes",
+  "catChain": "Chain",
+  "catOil": "Engine oil",
+  "catOilFilter": "Oil filter",
+  "catOther": "Other",
+  "catTires": "Tires",
+  "cost": "Cost",
+  "currentOdometer": "Current odometer",
+  "date": "Date",
+  "daysLeft": "{days} days left",
+  "@daysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "delete": "Delete",
+  "deletePlanMessage": "Delete the plan \"{name}\" and its reminder?",
+  "@deletePlanMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deletePlanTitle": "Delete plan?",
+  "deleteRecordMessage": "This record will be deleted for good.",
+  "deleteRecordTitle": "Delete record?",
+  "deleteVehicleMessage": "{name} and all its records, plans and reminders will be deleted.",
+  "@deleteVehicleMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteVehicleTitle": "Delete vehicle?",
+  "distanceKm": "{km} km away",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Edit",
+  "editMaintenance": "Edit maintenance",
+  "editPlan": "Edit plan",
+  "editVehicle": "Edit vehicle",
+  "errInvalidOdometer": "The odometer cannot be lower than the current reading.",
+  "everyKm": "Every {km} km",
+  "@everyKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "everyMonths": "Every {months} months",
+  "@everyMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "intervalKmLabel": "Every how many km (optional)",
+  "intervalMonthsLabel": "Every how many months (optional)",
+  "invalidNumber": "Enter a valid number",
+  "invalidYear": "Enter a valid year",
+  "kmLeft": "{km} km left",
+  "@kmLeft": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "kmUnit": "km",
+  "kmValue": "{km} km",
+  "@kmValue": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "lastMaintenance": "Last maintenance",
+  "lastService": "Last time it was done",
+  "locationDenied": "Location is off, so showing centers without distance. Search by name or area above.",
+  "locationDeniedForever": "Location permission is blocked. Enable it in settings, or search by name or area above.",
+  "locationServiceOff": "Location services are turned off. Turn them on, or search by name or area above.",
+  "logMaintenance": "Log maintenance",
+  "maintenancePlans": "Maintenance plans",
+  "maintenanceSaved": "Maintenance saved",
+  "maintenanceType": "Maintenance type",
+  "makeActive": "Make active",
+  "markDone": "Done",
+  "model": "Model",
+  "moneyValue": "{amount} EGP",
+  "@moneyValue": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "myGarage": "My garage",
+  "noCentersFound": "No service centers match your search.",
+  "noHistoryMessage": "Log your first maintenance to start your history.",
+  "noHistoryTitle": "No maintenance records yet",
+  "noPlansMessage": "Add a plan or use the ready-made ones to get reminders.",
+  "noPlansTitle": "No plans yet",
+  "noRemindersInFilter": "No reminders in this status.",
+  "noRemindersMessage": "Reminders appear once you add a maintenance plan.",
+  "noRemindersTitle": "No reminders yet",
+  "noVehiclesMessage": "Add your car or motorcycle to start tracking maintenance.",
+  "noVehiclesTitle": "No vehicles yet",
+  "notesOptional": "Notes (optional)",
+  "notifActionDone": "Done",
+  "notifActionSnooze": "Remind me tomorrow",
+  "notifChannelDescription": "Maintenance reminders for your vehicles",
+  "notifChannelName": "Maintenance reminders",
+  "notifDueTodayBody": "{vehicle}: maintenance is due today.",
+  "@notifDueTodayBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDueTodayTitle": "{category} is due today",
+  "@notifDueTodayTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLateBody": "{vehicle}: this maintenance is overdue.",
+  "@notifLateBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLateTitle": "{category} is overdue",
+  "@notifLateTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSoonBody": "{vehicle}: maintenance is coming up soon.",
+  "@notifSoonBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSoonTitle": "{category} is coming up",
+  "@notifSoonTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerAtService": "Odometer at service",
+  "odometerHelper": "Current reading: {km}",
+  "@odometerHelper": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerNow": "Odometer: {km}",
+  "@odometerNow": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerUpdated": "Odometer updated, reminders recalculated",
+  "offlineNoPending": "You are offline. Using saved data.",
+  "offlinePending": "You are offline. {count} changes will sync when you reconnect.",
+  "@offlinePending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openSettings": "Open settings",
+  "overdueDays": "Overdue by {days} days",
+  "@overdueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "overdueKm": "Overdue by {km} km",
+  "@overdueKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingSync": "{count} changes waiting to sync",
+  "@pendingSync": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "periodAll": "All time",
+  "periodLast3Months": "Last 3 months",
+  "periodThisMonth": "This month",
+  "periodThisYear": "This year",
+  "planNeedsInterval": "Enter kilometers, months, or both.",
+  "plateOptional": "Plate number (optional)",
+  "recordsCount": "{count} records",
+  "@recordsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderOn": "Remind me",
+  "repeatEvery": "Repeat",
+  "retry": "Try again",
+  "save": "Save",
+  "searchCenters": "Search by name or area",
+  "statPlans": "Plans",
+  "statRecords": "Records",
+  "statTotalCost": "Total cost",
+  "statusLate": "Overdue",
+  "statusOk": "Good",
+  "statusSoon": "Soon",
+  "statusSummary": "Status",
+  "switchVehicle": "Switch vehicle",
+  "syncNow": "Sync now",
+  "syncing": "Syncing...",
+  "templatesApplied": "Plans added",
+  "thisMonthCost": "This month",
+  "totalCost": "Total cost",
+  "upcomingMaintenance": "Upcoming maintenance",
+  "update": "Update",
+  "updateOdometer": "Update odometer",
+  "vehicle": "Vehicle",
+  "vehicleCar": "Car",
+  "vehicleDetails": "Vehicle details",
+  "vehicleMotorcycle": "Motorcycle",
+  "year": "Year"
+}

@@ -1,0 +1,321 @@
+{
+  "@@locale": "ar",
+  "appName": "على الميعاد",
+  "tagline": "خلّي صيانة عربيتك وموتوسيكلك في معادها",
+  "login": "تسجيل الدخول",
+  "signup": "إنشاء حساب",
+  "logout": "تسجيل الخروج",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "fullName": "الاسم بالكامل",
+  "showPassword": "إظهار كلمة المرور",
+  "hidePassword": "إخفاء كلمة المرور",
+  "loginTitle": "أهلاً بعودتك",
+  "loginSubtitle": "سجّل دخولك علشان تتابع صيانة مركباتك",
+  "signupTitle": "أنشئ حسابك",
+  "signupSubtitle": "ابدأ متابعة صيانة مركباتك في دقايق",
+  "noAccount": "ليس لديك حساب؟",
+  "haveAccount": "لديك حساب بالفعل؟",
+  "language": "اللغة",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "fieldRequired": "هذا الحقل مطلوب",
+  "invalidEmail": "اكتب بريد إلكتروني صحيح",
+  "passwordTooShort": "كلمة المرور لازم تكون {min} حروف على الأقل",
+  "passwordsMismatch": "كلمتا المرور غير متطابقتين",
+  "errInvalidEmail": "البريد الإلكتروني غير صالح.",
+  "errUserDisabled": "تم تعطيل هذا الحساب.",
+  "errUserNotFound": "مفيش حساب بالبيانات دي.",
+  "errWrongPassword": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "errEmailInUse": "هذا البريد مسجّل بالفعل.",
+  "errWeakPassword": "كلمة المرور ضعيفة.",
+  "errNetwork": "مفيش اتصال بالإنترنت. حاول تاني.",
+  "errTooManyRequests": "محاولات كتير. حاول بعد شوية.",
+  "errPermission": "ليس لديك صلاحية لتنفيذ هذا الإجراء.",
+  "errOperationNotAllowed": "تسجيل الدخول بالبريد غير مفعّل للتطبيق.",
+  "errCache": "تعذّر قراءة أو حفظ البيانات على الجهاز.",
+  "errUnknown": "حصل خطأ. حاول مرة تانية.",
+  "tabHome": "الرئيسية",
+  "tabHistory": "السجل",
+  "tabReminders": "التذكيرات",
+  "tabMap": "الخريطة",
+  "welcomeUser": "أهلاً، {name}",
+  "addNew": "إضافة",
+  "activeVehicle": "النشطة",
+  "addPlan": "إضافة خطة",
+  "addVehicle": "إضافة مركبة",
+  "allCategories": "الكل",
+  "allVehicles": "كل المركبات",
+  "allowLocation": "السماح بالموقع",
+  "applyTemplates": "استخدم خطط جاهزة",
+  "applyTemplatesHint": "بتضيف فترات صيانة معتادة لنوع مركبتك، وتقدر تعدّل كل واحدة.",
+  "brand": "الماركة",
+  "cancel": "إلغاء",
+  "catAirFilter": "فلتر الهواء",
+  "catBattery": "البطارية",
+  "catBrakes": "الفرامل",
+  "catChain": "الجنزير",
+  "catOil": "زيت المحرك",
+  "catOilFilter": "فلتر الزيت",
+  "catOther": "أخرى",
+  "catTires": "الإطارات",
+  "cost": "التكلفة",
+  "currentOdometer": "قراءة العداد الحالية",
+  "date": "التاريخ",
+  "daysLeft": "باقي {days} يوم",
+  "@daysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "delete": "حذف",
+  "deletePlanMessage": "هتحذف خطة \"{name}\" والتذكير بتاعها؟",
+  "@deletePlanMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deletePlanTitle": "حذف الخطة؟",
+  "deleteRecordMessage": "السجل ده هيتحذف نهائياً.",
+  "deleteRecordTitle": "حذف السجل؟",
+  "deleteVehicleMessage": "{name} وكل سجلاتها وخططها وتذكيراتها هتتحذف.",
+  "@deleteVehicleMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteVehicleTitle": "حذف المركبة؟",
+  "distanceKm": "على بعد {km} كم",
+  "@distanceKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "تعديل",
+  "editMaintenance": "تعديل الصيانة",
+  "editPlan": "تعديل الخطة",
+  "editVehicle": "تعديل المركبة",
+  "errInvalidOdometer": "العداد ما ينفعش يكون أقل من القراءة الحالية.",
+  "everyKm": "كل {km} كم",
+  "@everyKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "everyMonths": "كل {months} شهر",
+  "@everyMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "intervalKmLabel": "كل كام كيلومتر (اختياري)",
+  "intervalMonthsLabel": "كل كام شهر (اختياري)",
+  "invalidNumber": "اكتب رقم صحيح",
+  "invalidYear": "اكتب سنة صحيحة",
+  "kmLeft": "باقي {km} كم",
+  "@kmLeft": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "kmUnit": "كم",
+  "kmValue": "{km} كم",
+  "@kmValue": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "lastMaintenance": "آخر صيانة",
+  "lastService": "آخر مرة اتعملت",
+  "locationDenied": "إذن الموقع مش متاح، فبنعرض المراكز من غير مسافة. ابحث بالاسم أو المنطقة فوق.",
+  "locationDeniedForever": "إذن الموقع مقفول. فعّله من الإعدادات، أو ابحث بالاسم أو المنطقة فوق.",
+  "locationServiceOff": "خدمة الموقع مقفولة. شغّلها، أو ابحث بالاسم أو المنطقة فوق.",
+  "logMaintenance": "سجّل صيانة",
+  "maintenancePlans": "خطط الصيانة",
+  "maintenanceSaved": "اتحفظت الصيانة",
+  "maintenanceType": "نوع الصيانة",
+  "makeActive": "اجعلها النشطة",
+  "markDone": "تمت",
+  "model": "الموديل",
+  "moneyValue": "{amount} ج.م",
+  "@moneyValue": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "myGarage": "الجراج بتاعي",
+  "noCentersFound": "مفيش مراكز مطابقة للبحث.",
+  "noHistoryMessage": "سجّل أول صيانة علشان يبدأ السجل.",
+  "noHistoryTitle": "لسه مفيش صيانة متسجلة",
+  "noPlansMessage": "أضف خطة أو استخدم الجاهزة علشان توصلك تذكيرات.",
+  "noPlansTitle": "لسه مفيش خطط",
+  "noRemindersInFilter": "مفيش تذكيرات بالحالة دي.",
+  "noRemindersMessage": "التذكيرات بتظهر أول ما تضيف خطة صيانة.",
+  "noRemindersTitle": "لسه مفيش تذكيرات",
+  "noVehiclesMessage": "أضف عربيتك أو موتوسيكلك علشان تبدأ متابعة الصيانة.",
+  "noVehiclesTitle": "لسه مفيش مركبات",
+  "notesOptional": "ملاحظات (اختياري)",
+  "notifActionDone": "تمت",
+  "notifActionSnooze": "ذكّرني بكرة",
+  "notifChannelDescription": "تذكيرات صيانة مركباتك",
+  "notifChannelName": "تذكيرات الصيانة",
+  "notifDueTodayBody": "{vehicle}: معاد الصيانة النهاردة.",
+  "@notifDueTodayBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifDueTodayTitle": "{category} معادها النهاردة",
+  "@notifDueTodayTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLateBody": "{vehicle}: الصيانة دي متأخرة.",
+  "@notifLateBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifLateTitle": "{category} متأخرة",
+  "@notifLateTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSoonBody": "{vehicle}: معاد الصيانة قرّب.",
+  "@notifSoonBody": {
+    "placeholders": {
+      "vehicle": {
+        "type": "String"
+      }
+    }
+  },
+  "notifSoonTitle": "{category} قرّبت",
+  "@notifSoonTitle": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerAtService": "قراءة العداد وقت الصيانة",
+  "odometerHelper": "القراءة الحالية: {km}",
+  "@odometerHelper": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerNow": "العداد: {km}",
+  "@odometerNow": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "odometerUpdated": "اتحدّث العداد واتحسبت التذكيرات",
+  "offlineNoPending": "أنت أوفلاين. بنستخدم البيانات المحفوظة.",
+  "offlinePending": "أنت أوفلاين. {count} تغييرات هتتزامن لما النت يرجع.",
+  "@offlinePending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "openSettings": "افتح الإعدادات",
+  "overdueDays": "متأخر {days} يوم",
+  "@overdueDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "overdueKm": "متأخر {km} كم",
+  "@overdueKm": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "pendingSync": "{count} تغييرات مستنية المزامنة",
+  "@pendingSync": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "periodAll": "كل الفترات",
+  "periodLast3Months": "آخر 3 شهور",
+  "periodThisMonth": "الشهر ده",
+  "periodThisYear": "السنة دي",
+  "planNeedsInterval": "اكتب كيلومترات أو شهور أو الاتنين.",
+  "plateOptional": "رقم اللوحة (اختياري)",
+  "recordsCount": "{count} سجل",
+  "@recordsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderOn": "ذكّرني",
+  "repeatEvery": "التكرار",
+  "retry": "حاول تاني",
+  "save": "حفظ",
+  "searchCenters": "ابحث بالاسم أو المنطقة",
+  "statPlans": "الخطط",
+  "statRecords": "السجلات",
+  "statTotalCost": "إجمالي التكلفة",
+  "statusLate": "متأخر",
+  "statusOk": "سليم",
+  "statusSoon": "قريب",
+  "statusSummary": "الحالة",
+  "switchVehicle": "تبديل المركبة",
+  "syncNow": "زامن دلوقتي",
+  "syncing": "بنزامن...",
+  "templatesApplied": "اتضافت الخطط",
+  "thisMonthCost": "تكلفة الشهر ده",
+  "totalCost": "إجمالي التكلفة",
+  "upcomingMaintenance": "الصيانة الجاية",
+  "update": "تحديث",
+  "updateOdometer": "تحديث العداد",
+  "vehicle": "المركبة",
+  "vehicleCar": "عربية",
+  "vehicleDetails": "تفاصيل المركبة",
+  "vehicleMotorcycle": "موتوسيكل",
+  "year": "سنة الصنع"
+}
