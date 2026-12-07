@@ -1,10 +1,12 @@
+import 'package:ala_elmiaad_app/core/utils/date_status.dart';
+import 'package:ala_elmiaad_app/features/vehicles/presentation/cubit/vehicle_cubit.dart';
+import 'package:ala_elmiaad_app/features/vehicles/presentation/widgets/vehicle_swithcher.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../../../core/router/routes.dart';
 import '../../../../core/theme/app_spacing.dart';
 import '../../../../core/utils/category_labels.dart';
-import '../../../../core/utils/data_status.dart';
 import '../../../../core/utils/formatters.dart';
 import '../../../../core/utils/l10n_extension.dart';
 import '../../../../core/widgets/state_views.dart';
@@ -14,9 +16,7 @@ import '../../../maintenance/presentation/widgets/category_ui.dart';
 import '../../../reminders/domain/entities/reminder_view.dart';
 import '../../../reminders/presentation/cubit/reminders_cubit.dart';
 import '../../../reminders/presentation/widgets/reminder_ui.dart';
-import '../../../vehicles/presentation/cubit/vehicles_cubit.dart';
 import '../../../vehicles/presentation/widgets/odometer_dialog.dart';
-import '../../../vehicles/presentation/widgets/vehicle_switcher.dart';
 
 /// الرئيسية: العربية النشطة، كروت الحالة (متأخر/قريب/سليم)، أقرب تذكيرات، وتكلفة الشهر.
 class DashboardPage extends StatelessWidget {
