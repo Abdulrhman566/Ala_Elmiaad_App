@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="ala_elmiaad_app"
+        android:label="علي الميعاد"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

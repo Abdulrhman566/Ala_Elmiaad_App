@@ -1,5 +1,6 @@
+import 'package:ala_elmiaad_app/core/storage/map_type_adapter.dart';
+
 import '../../../../core/constants/app_constants.dart';
-import '../../../../core/storage/map_type_adapter.dart';
 import '../../../../core/utils/firestore_parsing.dart';
 import '../../domain/entities/vehicle_entity.dart';
 
